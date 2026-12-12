@@ -1,22 +1,25 @@
-Hi, I'm Aysa Siddika! 👋
+Hi there! 👋 I'm Aysa Siddika
 
-🎓 Accounting & Information Systems Student at Jagannath University, Bangladesh.
+🎓 Accounting & Information Systems Student | Jagannath University
+📊 Interested in Accounting, Finance, Research & Technology
+🌱 Always learning and exploring new opportunities.
 
-About Me
+📫 Connect with Me
 
-- 📊 Interested in Accounting, Finance & Business.
-- 💻 Learning technology and digital tools.
-- 📚 Always exploring new skills and opportunities.
-- 🎯 Aspiring Businesswoman.
+- Email: "aysasiddika0234@gmail.com" (mailto:aysasiddika0234@gmail.com)
+- LinkedIn: "Aysa Siddika" (https://www.linkedin.com/in/ayesha-siddika-1a4108365)
 
-Tools & Skills
+💡 A Little About Me
 
-- Microsoft Excel, Word & PowerPoint
-- Google Sheets, Docs & Forms
-- Canva
+- Passionate about learning new skills.
+- Interested in Accounting, Finance, and Business.
+- Exploring technology and digital tools.
+- Always looking for opportunities to grow and improve.
 
-Let's Connect!
+✨ My Goal
 
-Always eager to learn, grow, and collaborate.
+To continuously learn, develop my skills, and create meaningful impact through knowledge and innovation.
 
-"Learning today, growing every day." 🌱
+---
+
+⭐ Thanks for visiting my profile!
